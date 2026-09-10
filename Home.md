@@ -9,7 +9,7 @@ need to do.
 - **New to Hallzee?** Follow the [teacher guide](Getting-Started-Users) to
   download the app, connect a terminal, add students, and use Hallzee during
   class.
-- **Need the app?** Open the [latest downloads](https://github.com/dannysombrero/hallzee/releases).
+- **Need the app?** Open the [desktop downloads](https://github.com/dannysombrero/hallzee/releases?q=client-v&expanded=true).
 - **Something is not working?** Use the
   [teacher troubleshooting table](Getting-Started-Users#when-something-isnt-working).
 - **Need an update?** The teacher guide explains both
